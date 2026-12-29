@@ -1,10 +1,16 @@
 # SpaceXperiment
 
+[![Tests](https://github.com/JustTriedfor/SpaceXperiment/actions/workflows/tests.yml/badge.svg)](https://github.com/JustTriedfor/SpaceXperiment/actions/workflows/tests.yml)
+
 A 2D rocket-landing simulator for a Falcon 9-class booster, built from scratch in Python, together with two controllers that fly it: a hand-written **scripted expert** and a **neural-network controller** that learned from the expert by behaviour cloning and DAgger (PPO from scratch was tried and did not learn to land). The simulator uses its own rigid-body physics (engine, gimbal, grid fins, gas thrusters, drag, wind, burning fuel), and the project measures how often each controller lands safely at four wind levels. The measured landing success rates feed a Monte Carlo model of CO2e emissions per launch.
 
 The project belongs to the paper **"Down to Earth: How Landing Success Probability Determines Expected Reflights and Life-Cycle CO2e per Launch of a Falcon 9-Class Booster"** by Firdaus Haryo Baskoro (SMA Semesta Semarang, Environmental category, GENIUS Olympiad).
 
 This is a student project. It is **not affiliated with SpaceX**. SpaceX uses its own guidance software; nothing here is SpaceX code or SpaceX data, and the vehicle numbers are approximate public figures or my own estimates.
+
+> This repository is kept as it was for the paper. Development continues in **[Lander command](https://github.com/JustTriedfor/Lander-command)**.
+
+![Safe landings by wind level, before and after retraining](paper_assets/retrain/chart_success_by_level_after.png)
 
 ## Main results
 
@@ -35,7 +41,7 @@ These numbers are read from `paper_assets/retrain/summary.csv` (the per-episode 
 | `src/training/` | reward, behaviour-cloning and DAgger code, PPO wrappers |
 | `src/app/` | a browser viewer (`server.py`, `index.html`) that replays landings with telemetry panels |
 | `src/utils/config.py` | all settings: wind levels, success rules, network size |
-| `tests/` | 130 unit tests |
+| `tests/` | 157 unit tests |
 | `tools/expert_tuning/` | scripts used to tune the expert's constants |
 | `models/checkpoints/` | the four small trained models used in the paper (about 0.6 MB each) |
 | `assets/` | recordings of the first prototype (a Box2D lunar lander) |
