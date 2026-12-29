@@ -8,7 +8,7 @@ The project belongs to the paper **"Down to Earth: How Landing Success Probabili
 
 This is a student project. It is **not affiliated with SpaceX**. SpaceX uses its own guidance software; nothing here is SpaceX code or SpaceX data, and the vehicle numbers are approximate public figures or my own estimates.
 
-> The simulator, models and results here are the ones used for the paper. Development continues in **[Lander command](https://github.com/JustTriedfor/Lander-command)**.
+> The landing simulator, models and landing results here are the ones used for the paper. Development continues in **[Lander command](https://github.com/JustTriedfor/Lander-command)**.
 
 ![Safe landings by wind level, before and after retraining](paper_assets/retrain/chart_success_by_level_after.png)
 
